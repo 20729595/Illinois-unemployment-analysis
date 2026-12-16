@@ -28,3 +28,4 @@ Source: Illinois Department of Employment Security (IDES).
 This project demonstrates how Excel can be used to organize employment data, calculate statistical measures, identify economic trends, and create visual dashboards.
 
 **Author:** Data Analytics Portfolio Project
+<img width="1152" height="933" alt="image" src="https://github.com/user-attachments/assets/5508cf36-b9ac-4dd8-b660-9b6652516017" />
